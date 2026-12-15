@@ -1,0 +1,27 @@
+{
+  "project": "MarketMochi - Retail Intelligence Dashboard",
+  "source": "Notebook Final Project DMV Kelompok 13",
+  "clean_rows": 512501,
+  "unique_customers_rfm": 4293,
+  "unique_products_clean": 4027,
+  "clusters": [
+    0,
+    1,
+    2
+  ],
+  "training_start": "2010-12-01 08:26:00",
+  "training_end": "2011-08-31 17:16:00",
+  "validation_start": "2011-09-01 08:25:00",
+  "validation_end": "2011-10-31 17:13:00",
+  "testing_start": "2011-11-01 08:16:00",
+  "testing_end": "2011-12-09 12:50:00",
+  "alpha_optimal": {
+    "General": 0.3,
+    "Cluster-Based": 0.5
+  },
+  "customer_item_matrix_shape": [
+    3282,
+    3500
+  ],
+  "note": "Gunakan hasil dan parameter dari notebook ini. Jangan mengarang atau mengganti hasil analisis."
+}
